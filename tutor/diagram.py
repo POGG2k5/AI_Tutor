@@ -141,10 +141,10 @@ def generate_ascii_diagram(
             "Em hãy cho thầy biết hai lần số bé bằng bao nhiêu nhé?"
         )
 
-    # Sơ đồ mặc định cho bài toán tỉ số chung
+    # Hướng dẫn chung khi chưa trích xuất được tỉ số cụ thể (tránh vẽ nhầm sơ đồ 1-3 cố định)
     return (
-        "Chào em! Ta có sơ đồ đoạn thẳng:\n"
-        "Số bé:  |----|\n"
-        "Số lớn: |----|----|----|\n\n"
-        "Em hãy quan sát sơ đồ và cho thầy biết mỗi đại lượng gồm mấy phần bằng nhau nhé?"
+        "Chào em! Để vẽ sơ đồ đoạn thẳng cho bài toán này, trước tiên em hãy xác định:\n"
+        "1. Đại lượng nào bé hơn để quy ước làm 1 phần (hoặc số phần tương ứng theo tỉ số trong đề bài)?\n"
+        "2. Tổng hoặc hiệu của hai đại lượng mà đề bài đã cho là bao nhiêu?\n\n"
+        "Em hãy nêu lại tỉ số hoặc phần em đang chưa rõ để thầy cùng vẽ sơ đồ với em nhé!"
     )
